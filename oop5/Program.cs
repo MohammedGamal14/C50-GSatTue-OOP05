@@ -32,6 +32,14 @@
                   from it and it can not be inherited. */
             #endregion
 
+            #region Q4
+            /* a) A method that is written as if it belonged to an existing type, without changing
+                  or inheriting that type.
+               b) The this keyword.
+               c) Inside a non-generic, non-nested static class.
+               d) No, it can only access the public (and internal) members. */
+            #endregion
+
 
         }
     }
