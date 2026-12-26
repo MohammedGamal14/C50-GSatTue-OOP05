@@ -165,6 +165,16 @@
             Console.WriteLine("Total Shipments Created : " + Shipment.GetTotalShipmentsCreated());
             Console.WriteLine();
             #endregion
+
+            #region Partial method
+            DeliveryUtilities.PrintSectionTitle("Partial Method");
+            Console.WriteLine();
+            standardShipment.UpdateTrackingStatus("Delivered");
+            Console.WriteLine();
+            #endregion
+
+
+
         }
     }
 }
