@@ -173,7 +173,33 @@
             Console.WriteLine();
             #endregion
 
+            #region Assignment 04 functionality still works
+            DeliveryUtilities.PrintSectionTitle("Assignment 04 Features");
+            Console.WriteLine();
 
+            DeliveryCenter deliveryCenter = new DeliveryCenter();
+            deliveryCenter.CenterName = "Cairo Center";
+            deliveryCenter.AddShipment(standardShipment);
+            deliveryCenter.AddShipment(expressShipment);
+            deliveryCenter.AddShipment(internationalShipment);
+
+            deliveryCenter.PrintAllShipments();
+
+            deliveryCenter.PrintTrackingStatuses();
+            Console.WriteLine();
+
+            DeliveryReport.PrintInsurance(standardShipment);
+            DeliveryReport.PrintInsurance(expressShipment);
+            DeliveryReport.PrintInsurance(internationalShipment);
+            Console.WriteLine();
+
+            // CompletedShipment now implements ITrackable and IInsurable
+            CompletedShipment completedShipment = new CompletedShipment(
+                "SH100", "Books", 2, 40, new DeliveryAddress("Cairo", "Tahrir Street", 15));
+            DeliveryReport.PrintShipment(completedShipment);
+            DeliveryReport.PrintInsurance(completedShipment);
+            Console.WriteLine();
+            #endregion
 
         }
     }
