@@ -52,6 +52,11 @@
             DeliveryUtilities.PrintSystemTitle();
             Console.WriteLine();
 
+            #region Static constructor
+            // First use of a static member: the static constructor runs automatically
+            Console.WriteLine("Total Shipments Created : " + Shipment.GetTotalShipmentsCreated());
+            Console.WriteLine();
+            #endregion
 
         }
     }
