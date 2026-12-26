@@ -156,6 +156,15 @@
             Console.WriteLine(internationalShipment.TrackingCode + " Is Delivered : " + internationalShipment.IsDelivered());
             Console.WriteLine();
             #endregion
+
+            #region Static utilities and static method
+            DeliveryUtilities.PrintSectionTitle("Static Utilities");
+            Console.WriteLine();
+            DeliveryUtilities.PrintSectionTitle("Delivery Center", '-');
+            Console.WriteLine();
+            Console.WriteLine("Total Shipments Created : " + Shipment.GetTotalShipmentsCreated());
+            Console.WriteLine();
+            #endregion
         }
     }
 }
