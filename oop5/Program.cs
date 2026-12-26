@@ -201,6 +201,8 @@
             Console.WriteLine();
             #endregion
 
+            DeliveryUtilities.PrintSectionTitle("Assignment Completed");
+
         }
     }
 }
