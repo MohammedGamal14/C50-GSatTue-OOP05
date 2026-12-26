@@ -58,6 +58,28 @@
             Console.WriteLine();
             #endregion
 
+            #region Creating shipments (static field)
+            DeliveryUtilities.PrintSectionTitle("Creating Shipments...");
+            Console.WriteLine();
+
+            StandardShipment standardShipment = new StandardShipment(
+                "SH001", "Laptop", 3, 80, new DeliveryAddress("Cairo", "Tahrir Street", 15));
+            Console.WriteLine("Standard Shipment Created");
+
+            ExpressShipment expressShipment = new ExpressShipment(
+                "SH002", "Mobile Phone", 2, 60, new DeliveryAddress("Alexandria", "Corniche Street", 7), 30);
+            Console.WriteLine("Express Shipment Created");
+
+            InternationalShipment internationalShipment = new InternationalShipment(
+                "SH003", "Television", 8, 120, new DeliveryAddress("Berlin", "Main Street", 22),
+                "Germany", 100);
+            Console.WriteLine("International Shipment Created");
+
+            Console.WriteLine();
+            Console.WriteLine("Total Shipments Created : " + Shipment.GetTotalShipmentsCreated());
+            Console.WriteLine();
+            #endregion
+
         }
     }
 }
