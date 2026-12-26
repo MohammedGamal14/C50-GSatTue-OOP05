@@ -145,7 +145,17 @@
             Console.WriteLine();
             #endregion
 
-
+            #region Extension methods
+            DeliveryUtilities.PrintSectionTitle("Extension Methods");
+            Console.WriteLine();
+            Console.WriteLine(standardShipment.GetSummary());
+            Console.WriteLine(expressShipment.GetSummary());
+            Console.WriteLine(internationalShipment.GetSummary());
+            Console.WriteLine();
+            Console.WriteLine(standardShipment.TrackingCode + " Is Delivered : " + standardShipment.IsDelivered());
+            Console.WriteLine(internationalShipment.TrackingCode + " Is Delivered : " + internationalShipment.IsDelivered());
+            Console.WriteLine();
+            #endregion
         }
     }
 }
