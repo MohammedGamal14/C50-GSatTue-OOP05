@@ -80,6 +80,23 @@
             Console.WriteLine();
             #endregion
 
+            #region Object copying (reference assignment)
+            DeliveryUtilities.PrintSectionTitle("Object Copying");
+            Console.WriteLine();
+
+            Shipment firstShipment = standardShipment;
+            Shipment assignedShipment = firstShipment;   
+            Console.WriteLine("Original Shipment  : " + firstShipment.TrackingCode);
+            Console.WriteLine("Assigned Shipment  : " + assignedShipment.TrackingCode);
+            Console.WriteLine();
+            Console.WriteLine("Same Object : " + ReferenceEquals(firstShipment, assignedShipment));
+
+            Shipment copiedShipment = firstShipment.CopyShipment();   
+            Console.WriteLine("Same Object (CopyShipment) : " + ReferenceEquals(firstShipment, copiedShipment));
+            Console.WriteLine();
+            #endregion
+
+
         }
     }
 }
