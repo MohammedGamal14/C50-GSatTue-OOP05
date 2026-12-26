@@ -116,7 +116,25 @@
             Console.WriteLine();
             #endregion
 
+            #region Deep copy
+            DeliveryUtilities.PrintSectionTitle("Deep Copy", '-');
+            Console.WriteLine();
 
+            standardShipment.Destination.City = "Cairo";   // restore the original address
+            Shipment deepCopy = standardShipment.DeepCopy();
+            Console.WriteLine("Original Shipment Address : " + standardShipment.Destination.City);
+            Console.WriteLine("Copied Shipment Address   : " + deepCopy.Destination.City);
+            Console.WriteLine();
+            Console.WriteLine("Changing copied shipment address...");
+            deepCopy.Destination.City = "Giza";
+            Console.WriteLine();
+            Console.WriteLine("Original Shipment Address : " + standardShipment.Destination.City);
+            Console.WriteLine("Copied Shipment Address   : " + deepCopy.Destination.City);
+            Console.WriteLine();
+            Console.WriteLine("Same DeliveryAddress Object : "
+                              + ReferenceEquals(standardShipment.Destination, deepCopy.Destination));
+            Console.WriteLine();
+            #endregion
 
         }
     }
