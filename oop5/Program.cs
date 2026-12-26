@@ -136,6 +136,16 @@
             Console.WriteLine();
             #endregion
 
+            #region Tracking status (partial method is called on every update)
+            DeliveryUtilities.PrintSectionTitle("Tracking Status");
+            Console.WriteLine();
+            standardShipment.UpdateTrackingStatus("In Transit");
+            expressShipment.UpdateTrackingStatus("Out For Delivery");
+            internationalShipment.UpdateTrackingStatus("Delivered");
+            Console.WriteLine();
+            #endregion
+
+
         }
     }
 }
