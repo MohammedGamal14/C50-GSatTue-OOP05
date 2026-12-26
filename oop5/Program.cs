@@ -40,6 +40,13 @@
                d) No, it can only access the public (and internal) members. */
             #endregion
 
+            #region Q5
+            /* a) A class whose definition is split over several files using the partial keyword.
+               b) To organize big classes by responsibility, and so several developers can work
+                  on different parts without conflicts (or to separate generated code).
+               c) A method declared in one part and (optionally) implemented in another part.
+               d) The declaration and all calls to it are removed by the compiler, with no error. */
+            #endregion
 
         }
     }
