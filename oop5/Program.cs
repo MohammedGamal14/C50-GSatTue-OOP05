@@ -96,6 +96,27 @@
             Console.WriteLine();
             #endregion
 
+            #region Shallow copy
+            DeliveryUtilities.PrintSectionTitle("Shallow Copy", '-');
+            Console.WriteLine();
+
+            Shipment shallowCopy = standardShipment.ShallowCopy();
+            Console.WriteLine("Original Shipment Address : " + standardShipment.Destination.City);
+            Console.WriteLine("Copied Shipment Address   : " + shallowCopy.Destination.City);
+            Console.WriteLine();
+            Console.WriteLine("Changing copied shipment address...");
+            shallowCopy.Destination.City = "Giza";
+            Console.WriteLine();
+            Console.WriteLine("Original Shipment Address : " + standardShipment.Destination.City);
+            Console.WriteLine("Copied Shipment Address   : " + shallowCopy.Destination.City);
+            Console.WriteLine();
+            Console.WriteLine("Same Shipment Object        : " + ReferenceEquals(standardShipment, shallowCopy));
+            Console.WriteLine("Same DeliveryAddress Object : "
+                              + ReferenceEquals(standardShipment.Destination, shallowCopy.Destination));
+            Console.WriteLine();
+            #endregion
+
+
 
         }
     }
