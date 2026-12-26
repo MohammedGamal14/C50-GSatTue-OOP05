@@ -21,6 +21,18 @@
                   address), so changing the copy must not change the original. */
             #endregion
 
+            #region Q3
+            /* a) A static field belongs to the class and is shared by all objects; an instance
+                  field belongs to each object separately.
+               b) A static method belongs to the class and is called with the class name. It can not
+                  directly access instance members (there is no object), only static ones.
+               c) A static constructor initializes static members. It has no access modifier or
+                  parameters and runs automatically once, before the first use of the class.
+               d) A static class contains only static members. No, you can not create an object
+                  from it and it can not be inherited. */
+            #endregion
+
+
         }
     }
 }
